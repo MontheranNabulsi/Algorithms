@@ -4,7 +4,7 @@
 
 //Using dynamic programming
 // A(n, m) = 1 + min[ max(A(n-1, m-1), A(k-n, m))]
-// if we are in n'th floor there will be alaways + 1 for dropping the ball on that floor
+
 //when we drop the balls, there is 2 possible events
 
 // 1- the ball breaks, then we need to check n-1, and we have now balls m - 1
