@@ -1,5 +1,5 @@
 def min_drops(N: int, M: int) -> int:
-    
+    """
     Return the minimum number of ball drops needed to determine
     the critical floor in a building with N floors and M balls.
     """
