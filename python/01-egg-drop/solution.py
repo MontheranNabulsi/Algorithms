@@ -14,3 +14,8 @@ def min_drops(N: int, M: int) -> int:
             dp[i] = dp[i] + dp[i-1] + 1
 
     return drops
+
+
+if __name__ == "__main__":
+    for n, m in [(10, 1), (10, 2), (36, 2), (100, 2), (100, 3)]:
+        print(f"N={n:>3} floors, M={m} balls -> {min_drops(n, m)} drops")
